@@ -6,11 +6,11 @@
 
 ### [지원 라이브러리](Home#지원-라이브러리)
 
-#### [공통](Home#공통)
+### [공통](Home#공통)
 
 - [유틸리티](Utils)
 
-#### [로봇](Home#로봇)
+### [로봇](Home#로봇)
 
 - [햄스터 S](HamsterS)
 - [햄스터](Hamster)
@@ -20,7 +20,7 @@
 - [라쿤봇](RaccoonBot)
 - [치즈스틱](CheeseStick)
 
-#### [AI 확장모듈](Home#ai-확장모듈)
+### [AI 확장모듈](Home#ai-확장모듈)
 
 - [음성 인식](ASR)
 - [얼굴 찾기](FaceDetection)
@@ -33,7 +33,7 @@
 - [ArUco 마커 찾기](ArucoMarker)
 - [카메라 자율주행하기](SelfDriving)
 
-#### [치즈스틱 확장모듈](Home#치즈스틱-확장모듈)
+### [치즈스틱 확장모듈](Home#치즈스틱-확장모듈)
 
 - [스위치](CSD01)
 - [RGB LED](CSD02)
