@@ -234,16 +234,16 @@ Utils.log(value, 'speed', 'cm/s')
 
 | 이름 | 구분 | 설명 | 범위 / 종류 | 기본값 |
 | --- | --- | --- | --- | --- |
+| signal | 입력값 | 그래프 신호 값 | 실수 | - |
 | name | 입력값 | 그래프 이름 | 문자열 | - |
 | min_val | 입력값 | 그래프 최소값 | 실수 | - |
 | max_val | 입력값 | 그래프 최대값 | 실수 | - |
 | color | 색상 | 그래프 색상 (hex) | hex 문자열 | - |
-| signal | 입력값 | 그래프 신호 값 | 실수 | - |
 
 **예제**
 
 ```python
-Utils.scope('channel1', -100, 100, '#f00', signal)
+Utils.scope(signal, 'channel1', -100, 100, '#ff0000')
 ```
 
 ---
