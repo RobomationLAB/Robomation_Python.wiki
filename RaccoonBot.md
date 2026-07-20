@@ -586,7 +586,7 @@ raccoonbot.battery()
 
 ---
 
-### `conveyor_speed`
+### `set_conveyor_speed`
 
 컨베이어의 속도를 설정합니다.
 
@@ -600,7 +600,7 @@ raccoonbot.battery()
 
 ```python
 raccoonbot = RaccoonBot(0)
-raccoonbot.conveyor_speed(100)
+raccoonbot.set_conveyor_speed(100)
 ```
 
 ---
