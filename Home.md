@@ -80,4 +80,4 @@ pip install -U robomation
 로보메이션의 서면 승인 없이 이 설명서와 설명서의 일부를 재생산하거나 복사할 수 없습니다.<br>
 
 ><a href="https://www.robomation.net" target="_blank">www.robomation.net</a><br>
-robomation version-0.1.0
+robomation version-0.1.3
