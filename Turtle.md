@@ -10,7 +10,7 @@ turtle = Turtle()                                 # 자동 탐색
 turtle = Turtle(0)                                # 인스턴스 번호
 turtle = Turtle("COM3")                           # 포트 이름
 turtle = Turtle("D9:4B:8B:A4:E1:67")              # 제품 고유 주소
-turtle = Turtle(0, port_name="COM3")                        # 번호 + 포트
+turtle = Turtle(0, port_name="COM3")              # 번호 + 포트
 turtle = Turtle(0, address="D9:4B:8B:A4:E1:67")   # 번호 + 주소
 turtle = Turtle(0, "COM3", "D94B8BA4E167")        # 번호 + 포트 + 주소
 ```
@@ -18,8 +18,8 @@ turtle = Turtle(0, "COM3", "D94B8BA4E167")        # 번호 + 포트 + 주소
 | 이름 | 구분 | 설명 | 범위 / 종류 | 기본값 |
 | --- | --- | --- | --- | --- |
 | index | 입력값 | 인스턴스 번호 (0부터 시작) | 0 이상 정수 | 0 |
-| port_name | 입력값 | 연결할 포트 이름. 해당 포트만 사용. | 문자열 (`COM3`, `/dev/cu.usbmodem1101` 등) | None (자동 탐색) |
-| address | 입력값 | 연결할 로봇의 제품 고유 주소. 주소가 일치하는 로봇만 연결. | 문자열 (16진수 12자리, : 는 생략 가능) | None (기종만 확인) |
+| port_name | 입력값 | 연결할 포트 이름. | 문자열 (`COM3`, `/dev/cu.usbmodem1101` 등) | None (자동 탐색) |
+| address | 입력값 | 연결할 로봇의 제품 고유 주소. | 문자열 (16진수 12자리, : 는 생략 가능) | None (기종만 확인) |
 
 ### 제품 고유 주소 확인 방법
 
