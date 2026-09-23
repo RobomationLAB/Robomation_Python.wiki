@@ -12,7 +12,7 @@ raccoonbot = RaccoonBot()                                 # 자동 탐색
 raccoonbot = RaccoonBot(0)                                # 인스턴스 번호
 raccoonbot = RaccoonBot("COM3")                           # 포트 이름
 raccoonbot = RaccoonBot("D9:4B:8B:A4:E1:67")              # 제품 고유 주소
-raccoonbot = RaccoonBot(0, port_name="COM3")                        # 번호 + 포트
+raccoonbot = RaccoonBot(0, port_name="COM3")              # 번호 + 포트
 raccoonbot = RaccoonBot(0, address="D9:4B:8B:A4:E1:67")   # 번호 + 주소
 raccoonbot = RaccoonBot(0, "COM3", "D94B8BA4E167")        # 번호 + 포트 + 주소
 ```
@@ -20,8 +20,8 @@ raccoonbot = RaccoonBot(0, "COM3", "D94B8BA4E167")        # 번호 + 포트 + �
 | 이름 | 구분 | 설명 | 범위 / 종류 | 기본값 |
 | --- | --- | --- | --- | --- |
 | index | 입력값 | 인스턴스 번호 (0부터 시작) | 0 이상 정수 | 0 |
-| port_name | 입력값 | 연결할 포트 이름. 해당 포트만 사용. | 문자열 (`COM3`, `/dev/cu.usbmodem1101` 등) | None (자동 탐색) |
-| address | 입력값 | 연결할 로봇의 제품 고유 주소. 주소가 일치하는 로봇만 연결. | 문자열 (16진수 12자리, : 는 생략 가능) | None (기종만 확인) |
+| port_name | 입력값 | 연결할 포트 이름. | 문자열 (`COM3`, `/dev/cu.usbmodem1101` 등) | None (자동 탐색) |
+| address | 입력값 | 연결할 로봇의 제품 고유 주소. | 문자열 (16진수 12자리, : 는 생략 가능) | None (기종만 확인) |
 
 ### 제품 고유 주소 확인 방법
 
@@ -521,7 +521,7 @@ raccoonbot.encoder(-1)
 
 ### `save_encoder`
 
-전달한 관절 각도 배열을 그대로 반환합니다. 변수에 현재 관절 각도 값을 저장하는 블록에 대응하며, 실제 변수 바인딩은 바깥쪽 `변수 = ...` 구문이 수행합니다.
+전달한 관절 각도 배열을 그대로 반환합니다. BlockComposer의 '변수에 현재 관절 각도 값을 저장하는 블록'에 대응하며, 실제 변수 바인딩은 바깥쪽 `변수 = ...` 구문이 수행합니다.
 
 **매개변수**
 
@@ -541,9 +541,9 @@ encoder = raccoonbot.save_encoder([3, -6, -73, 60])
 
 ---
 
-### `get_xyz`
+### `get_coordinates`
 
-기준점의 현재 xyz 좌표를 반환합니다. `pos` 를 생략(None)하면 `[x, y, z]` 전체 배열을, 지정하면 해당 축 값만 반환합니다.
+기준점의 현재 좌표를 반환합니다. `pos` 를 생략(None)하면 `[x, y, z]` 전체 배열을, 지정하면 해당 축 값만 반환합니다.
 
 **매개변수**
 
@@ -560,10 +560,10 @@ encoder = raccoonbot.save_encoder([3, -6, -73, 60])
 raccoonbot = RaccoonBot(0)
 
 # 특정 축
-raccoonbot.get_xyz('wrist', 'x')
+raccoonbot.get_coordinates('wrist', 'x')
 
 # 전체 (3-element 배열)
-raccoonbot.get_xyz('wrist')
+raccoonbot.get_coordinates('wrist')
 ```
 
 ---
