@@ -15,7 +15,7 @@ Windows / macOS / Chromebook 어느 환경에서든, VSCode 같은 파이썬 환
 
 만약 파이썬 설치가 처음이라면, [**초보자를 위한 파이썬 설치 가이드**](https://github.com/RobomationLAB/Robomation_Python/wiki/초보자를-위한-파이썬-설치-가이드)를 클릭하세요.  
 
-`robomation` 파이썬을 활용해 블록코딩 및 스크립트 코딩을 하고 싶다면, 🧩 [**RobomationLAB 바로가기**](https://robomationlab.com/BlockComposer)를 클릭하세요.  
+`robomation` 파이썬을 활용해 블록코딩 및 스크립트 코딩을 하고 싶다면, 🧩 [**RobomationLAB 바로가기**](https://blockcomposer.robomationlab.com)를 클릭하세요.  
 
 <br>
 
